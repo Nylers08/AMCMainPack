@@ -1,0 +1,139 @@
+{
+  "credit": "AMCSpellBook 3D Meteorite Scorch & Fire Trace",
+  "gui_light": "front",
+  "textures": {
+    "scorch": "amcspellbook:item/fireball_scorch",
+    "core": "amcspellbook:item/fireball_orb_core",
+    "flame": "amcspellbook:item/fireball_orb",
+    "particle": "amcspellbook:item/fireball_scorch"
+  },
+  "elements": [
+    {
+      "name": "scorch_crater_plate",
+      "from": [0.0, 8.02, 0.0],
+      "to": [16.0, 8.20, 16.0],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 7, 16, 8], "texture": "#scorch" },
+        "east":  { "uv": [0, 7, 16, 8], "texture": "#scorch" },
+        "south": { "uv": [0, 7, 16, 8], "texture": "#scorch" },
+        "west":  { "uv": [0, 7, 16, 8], "texture": "#scorch" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#scorch" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#scorch" }
+      }
+    },
+    {
+      "name": "molten_center_pool",
+      "from": [5.2, 8.05, 5.2],
+      "to": [10.8, 8.55, 10.8],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "east":  { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "south": { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "west":  { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#core" }
+      }
+    },
+    {
+      "name": "crater_ridge_n",
+      "from": [3.5, 8.0, 1.8],
+      "to": [12.5, 9.5, 3.6],
+      "rotation": { "angle": -22.5, "axis": "x", "origin": [8, 8.2, 2.7] },
+      "faces": {
+        "north": { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "east":  { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "south": { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "west":  { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "up":    { "uv": [2, 2, 14, 5],  "texture": "#scorch" }
+      }
+    },
+    {
+      "name": "crater_ridge_s",
+      "from": [3.5, 8.0, 12.4],
+      "to": [12.5, 9.5, 14.2],
+      "rotation": { "angle": 22.5, "axis": "x", "origin": [8, 8.2, 13.3] },
+      "faces": {
+        "north": { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "east":  { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "south": { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "west":  { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "up":    { "uv": [2, 2, 14, 5],  "texture": "#scorch" }
+      }
+    },
+    {
+      "name": "crater_ridge_w",
+      "from": [1.8, 8.0, 3.5],
+      "to": [3.6, 9.5, 12.5],
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [2.7, 8.2, 8] },
+      "faces": {
+        "north": { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "east":  { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "south": { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "west":  { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "up":    { "uv": [2, 2, 5, 14],  "texture": "#scorch" }
+      }
+    },
+    {
+      "name": "crater_ridge_e",
+      "from": [12.4, 8.0, 3.5],
+      "to": [14.2, 9.5, 12.5],
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [13.3, 8.2, 8] },
+      "faces": {
+        "north": { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "east":  { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "south": { "uv": [4, 6, 8, 12],  "texture": "#scorch" },
+        "west":  { "uv": [2, 6, 14, 12], "texture": "#scorch" },
+        "up":    { "uv": [2, 2, 5, 14],  "texture": "#scorch" }
+      }
+    },
+    {
+      "name": "impact_flame_a",
+      "from": [2.5, 8.1, 7.95],
+      "to": [13.5, 15.6, 8.05],
+      "shade": false,
+      "rotation": { "angle": 45, "axis": "y", "origin": [8, 8.1, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#flame" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#flame" }
+      }
+    },
+    {
+      "name": "impact_flame_b",
+      "from": [2.5, 8.1, 7.95],
+      "to": [13.5, 15.6, 8.05],
+      "shade": false,
+      "rotation": { "angle": -45, "axis": "y", "origin": [8, 8.1, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#flame" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#flame" }
+      }
+    },
+    {
+      "name": "outer_ember_flame_1",
+      "from": [9.5, 8.1, 3.0],
+      "to": [14.5, 12.6, 3.08],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "y", "origin": [12, 8.1, 3.04] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#flame" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#flame" }
+      }
+    },
+    {
+      "name": "outer_ember_flame_2",
+      "from": [1.5, 8.1, 12.9],
+      "to": [6.5, 12.6, 12.98],
+      "shade": false,
+      "rotation": { "angle": -22.5, "axis": "y", "origin": [4, 8.1, 12.94] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#flame" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#flame" }
+      }
+    }
+  ],
+  "display": {
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1.0, 1.0, 1.0] },
+    "gui":   { "rotation": [30, 45, 0], "translation": [0, 0, 0], "scale": [0.75, 0.75, 0.75] }
+  }
+}

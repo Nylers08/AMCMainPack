@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "supported_formats": {
+      "min_inclusive": 15,
+      "max_inclusive": 99
+    },
+    "description": "§6§lAMC Main Server Pack §7[1.21+]§r\n§8Основной ресурспак сервера (3D-модели и способности)"
+  }
+}

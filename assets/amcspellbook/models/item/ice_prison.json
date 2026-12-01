@@ -1,0 +1,57 @@
+{
+  "credit": "AMCSpellBook 3D Frozen Ice Monolith Prison",
+  "gui_light": "front",
+  "textures": {
+    "ice": "amcspellbook:item/ice_prison",
+    "core": "amcspellbook:item/ice_crystal",
+    "particle": "amcspellbook:item/ice_prison"
+  },
+  "elements": [
+    {
+      "name": "main_ice_block",
+      "from": [1.5, 8.0, 1.5],
+      "to": [14.5, 31.5, 14.5],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "faceted_crystal_shell",
+      "from": [2.2, 9.5, 2.2],
+      "to": [13.8, 29.0, 13.8],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "y", "origin": [8, 19, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "ice_top_crown",
+      "from": [3.5, 30.5, 3.5],
+      "to": [12.5, 32.0, 12.5],
+      "shade": false,
+      "rotation": { "angle": 45, "axis": "y", "origin": [8, 31, 8] },
+      "faces": {
+        "north": { "uv": [2, 2, 14, 6],  "texture": "#core" },
+        "east":  { "uv": [2, 2, 14, 6],  "texture": "#core" },
+        "south": { "uv": [2, 2, 14, 6],  "texture": "#core" },
+        "west":  { "uv": [2, 2, 14, 6],  "texture": "#core" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#core" }
+      }
+    }
+  ],
+  "display": {
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1.0, 1.0, 1.0] },
+    "gui":   { "rotation": [20, 45, 0], "translation": [0, -3, 0], "scale": [0.65, 0.65, 0.65] }
+  }
+}
