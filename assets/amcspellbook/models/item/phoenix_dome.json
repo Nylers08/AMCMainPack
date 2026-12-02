@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "amcspellbook:item/flame_shield"
+    "layer0": "amcspellbook:item/phoenix_dome"
   }
 }

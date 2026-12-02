@@ -1,0 +1,71 @@
+{
+  "credit": "AMCSpellBook 3D Circling Phoenix Spirit",
+  "gui_light": "front",
+  "textures": {
+    "feather": "amcspellbook:item/phoenix_feather",
+    "panel": "amcspellbook:item/phoenix_dome_panel",
+    "particle": "amcspellbook:item/phoenix_feather"
+  },
+  "elements": [
+    {
+      "name": "phoenix_body",
+      "from": [7.1, 7.2, 4.8],
+      "to": [8.9, 8.8, 10.8],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#feather" }
+      }
+    },
+    {
+      "name": "phoenix_crest_head",
+      "from": [7.5, 8.3, 3.0],
+      "to": [8.5, 9.6, 5.2],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "x", "origin": [8, 8.6, 4.8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#feather" }
+      }
+    },
+    {
+      "name": "left_wing_inner",
+      "from": [1.5, 7.95, 5.4],
+      "to": [7.2, 8.12, 9.8],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [7.2, 8.0, 7.6] },
+      "faces": {
+        "up":   { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#feather" }
+      }
+    },
+    {
+      "name": "right_wing_inner",
+      "from": [8.8, 7.95, 5.4],
+      "to": [14.5, 8.12, 9.8],
+      "shade": false,
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [8.8, 8.0, 7.6] },
+      "faces": {
+        "up":   { "uv": [0, 0, 16, 16], "texture": "#feather" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#feather" }
+      }
+    },
+    {
+      "name": "tail_plume_center",
+      "from": [6.5, 7.95, 10.6],
+      "to": [9.5, 8.1, 15.6],
+      "shade": false,
+      "faces": {
+        "up":   { "uv": [0, 0, 16, 16], "texture": "#panel" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#panel" }
+      }
+    }
+  ]
+}
