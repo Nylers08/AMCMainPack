@@ -1,0 +1,77 @@
+{
+  "credit": "AMCSpellBook 3D Frost Nova Wave Ring",
+  "gui_light": "front",
+  "textures": {
+    "ring": "amcspellbook:item/frost_ring",
+    "ice": "amcspellbook:item/ice_core",
+    "particle": "amcspellbook:item/ice_core"
+  },
+  "elements": [
+    {
+      "name": "frost_floor_ring",
+      "from": [0.0, 8.02, 0.0],
+      "to": [16.0, 8.08, 16.0],
+      "shade": false,
+      "faces": {
+        "up":   { "uv": [0, 0, 16, 16], "texture": "#ring" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#ring" }
+      }
+    },
+    {
+      "name": "frost_shard_n",
+      "from": [6.5, 8.0, 0.8],
+      "to": [9.5, 11.4, 2.6],
+      "shade": false,
+      "rotation": { "angle": -22.5, "axis": "x", "origin": [8, 8.1, 1.7] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "frost_shard_s",
+      "from": [6.5, 8.0, 13.4],
+      "to": [9.5, 11.4, 15.2],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "x", "origin": [8, 8.1, 14.3] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "frost_shard_w",
+      "from": [0.8, 8.0, 6.5],
+      "to": [2.6, 11.4, 9.5],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [1.7, 8.1, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "frost_shard_e",
+      "from": [13.4, 8.0, 6.5],
+      "to": [15.2, 11.4, 9.5],
+      "shade": false,
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [14.3, 8.1, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    }
+  ]
+}

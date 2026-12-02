@@ -1,0 +1,36 @@
+{
+  "credit": "AMCSpellBook 3D Arcane Homing Missile Bolt (+Z Forward)",
+  "gui_light": "front",
+  "textures": {
+    "core": "amcspellbook:item/arcane_core",
+    "rift": "amcspellbook:item/arcane_rift",
+    "particle": "amcspellbook:item/arcane_core"
+  },
+  "elements": [
+    {
+      "name": "arcane_bolt_core",
+      "from": [5.8, 5.8, 3.2],
+      "to": [10.2, 10.2, 12.8],
+      "shade": false,
+      "rotation": { "angle": 45, "axis": "z", "origin": [8, 8, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#core" }
+      }
+    },
+    {
+      "name": "arcane_ring_halo",
+      "from": [3.5, 3.5, 7.95],
+      "to": [12.5, 12.5, 8.05],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#rift" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#rift" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "credit": "AMCSpellBook 3D Frost Shackles Crystal",
+  "gui_light": "front",
+  "textures": {
+    "ice": "amcspellbook:item/ice_core",
+    "ring": "amcspellbook:item/frost_ring",
+    "particle": "amcspellbook:item/ice_core"
+  },
+  "elements": [
+    {
+      "name": "crystal_base",
+      "from": [3.0, 8.02, 3.0],
+      "to": [13.0, 8.08, 13.0],
+      "shade": false,
+      "faces": {
+        "up":   { "uv": [0, 0, 16, 16], "texture": "#ring" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#ring" }
+      }
+    },
+    {
+      "name": "crystal_prism_a",
+      "from": [4.6, 8.0, 4.6],
+      "to": [11.4, 15.0, 11.4],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "y", "origin": [8, 8.5, 8] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "crystal_spike_nw",
+      "from": [3.4, 8.1, 3.4],
+      "to": [6.4, 13.2, 6.4],
+      "shade": false,
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [4.9, 8.1, 4.9] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    },
+    {
+      "name": "crystal_spike_se",
+      "from": [9.6, 8.1, 9.6],
+      "to": [12.6, 13.2, 12.6],
+      "shade": false,
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [11.1, 8.1, 11.1] },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#ice" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#ice" }
+      }
+    }
+  ]
+}
