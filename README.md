@@ -2,5 +2,5 @@
 
 Основной ресурспак сервера (3D-модели, иконки способностей, эффекты).
 
-- Прямая ссылка на актуальный архив: `packs/AMCMainPack-v1.zip`
-- SHA-1: `b7d2a0613ac9a57b57eacbb0b73a63124ef4e1c7`
+- Архив: `packs/AMCMainPack-v2.zip`
+- SHA-1: `0c628ad0d4a39b604355d365f13cf78baa49c8aa`
